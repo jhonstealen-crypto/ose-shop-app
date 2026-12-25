@@ -719,3 +719,25 @@ h1, h2, h3 {
   .ose-footer-grid {grid-template-columns:repeat(2,1fr);gap:20px}
   .ose-about h2,.ose-reviews h2,.ose-faq h2,.ose-location h2 {font-size:24px}
 }
+/* OSE WISHLIST HEART */
+.product-visual {
+  position: relative;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d4af37;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #d4af37;
+  font-size: 23px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
